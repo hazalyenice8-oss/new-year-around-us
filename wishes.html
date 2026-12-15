@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wishes · New Year Around Us</title>
+<meta name="claude:search" content="The wish wall of the New Year Around Us site: write a wish for someone near you, pick a colour and hang it on a wall of dark gold-edged cards.">
+<meta name="description" content="New Year Around Us — before the year ends, look around you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html#home" class="logo">New Year <em>Around Us</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav-links" id="nav">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="story.html">Story</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="wishes.html" aria-current="page">Wishes</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container grid-2" style="gap:4rem;align-items:start">
+      <div>
+        <p class="label">The Wish Wall</p>
+        <h1 class="display" style="font-size:clamp(3rem,7vw,6rem)">A wish<span class="script" style="display:block;font-size:.7em;margin-left:.25em">for them</span></h1>
+        <p class="lead" style="margin-top:1.5rem">Not for yourself this time. Write one wish for someone near you, choose a colour and hang it on our wall.</p>
+        <p class="label" style="margin-top:2.5rem;color:var(--muted)">Time left to say it this year</p>
+        <div class="counter-row">
+          <div class="counter-box"><strong data-count="d">0</strong><span>Days</span></div>
+          <div class="counter-box"><strong data-count="h">00</strong><span>Hours</span></div>
+          <div class="counter-box"><strong data-count="m">00</strong><span>Min</span></div>
+        </div>
+      </div>
+      <form class="card wish-form reveal" id="wish-form">
+        <label for="wish-text">Your wish
+          <textarea id="wish-text" maxlength="160" placeholder="I wish my little brother a year full of…" required></textarea>
+        </label>
+        <label for="wish-name">Your name (optional)
+          <input id="wish-name" maxlength="40" autocomplete="given-name">
+        </label>
+        <fieldset class="colors">
+          <legend>Colour</legend>
+          <label><input type="radio" name="color" value="#d6b26e" checked aria-label="Gold"><span style="--c:#d6b26e"></span></label>
+          <label><input type="radio" name="color" value="#a8323a" aria-label="Berry"><span style="--c:#a8323a"></span></label>
+          <label><input type="radio" name="color" value="#24483b" aria-label="Pine"><span style="--c:#24483b"></span></label>
+          <label><input type="radio" name="color" value="#f6f1e8" aria-label="Ivory"><span style="--c:#f6f1e8"></span></label>
+        </fieldset>
+        <div><button class="btn btn-solid" type="submit">Hang my wish</button></div>
+        <p class="note" style="margin:0">Wishes are saved only in this browser.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Health</span><span>Love</span><span>Courage</span><span>Peace</span><span>Laughter</span><span>Home</span>
+      <span>Health</span><span>Love</span><span>Courage</span><span>Peace</span><span>Laughter</span><span>Home</span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <p class="label reveal">On the wall</p>
+      <h2 class="title reveal"><span id="wish-total">0</span> wishes, <em>all for someone else.</em></h2>
+      <div class="grid-3 wall" id="wall"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; <span data-year>2026</span> New Year Around Us · A web design class project</span>
+    <nav><a href="index.html#home">Home</a><a href="story.html">Story</a><a href="gallery.html">Gallery</a><a href="wishes.html">Wishes</a></nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

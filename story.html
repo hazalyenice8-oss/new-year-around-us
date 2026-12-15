@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story · New Year Around Us</title>
+<meta name="claude:search" content="The story page of the New Year Around Us site: four short chapters about the last night of the year, set in a dark night-and-gold magazine style with large photos and scroll-in text.">
+<meta name="description" content="New Year Around Us — before the year ends, look around you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html#home" class="logo">New Year <em>Around Us</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav-links" id="nav">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="story.html" aria-current="page">Story</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="wishes.html">Wishes</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <p class="label">A story in four chapters</p>
+      <h1 class="display">The last night<span class="script" style="display:block;font-size:.7em;margin-left:.25em">of the year</span></h1>
+      <p class="lead" style="margin-top:1.5rem">This is not a story about gifts or fireworks. It is about the one thing we always forget to count down: the people around us.</p>
+      <div class="grid-4 numbered steps" style="margin-top:3.5rem">
+        <a class="card" href="#ch1"><h3>The year is closing</h3><p>Lights on the way home</p></a>
+        <a class="card" href="#ch2"><h3>Around the table</h3><p>Tea and gingerbread</p></a>
+        <a class="card" href="#ch3"><h3>Around the city</h3><p>Golden reindeer at night</p></a>
+        <a class="card" href="#ch4"><h3>Around us</h3><p>Two sleepy friends</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="chapter" id="ch1">
+        <div class="chapter-photo reveal"><img class="photo-shadow" src="img/foto-04.jpg" alt="Lights on the way home" loading="lazy"></div>
+        <div>
+          <p class="label reveal">Chapter 01 · The road home</p>
+          <h2 class="title reveal">The year is closing.</h2>
+          <span class="script reveal">Hope</span>
+          <p class="dropcap reveal">December arrives quietly. The streets fill with light, the calendar runs out of pages, and suddenly we notice how fast it all went.</p>
+          <p class="reveal">Somewhere in those 365 days there were calls we postponed and visits we kept moving to “next week”. Next week is almost the next year.</p>
+        </div>
+      </article>
+
+      <article class="chapter" id="ch2">
+        <div class="chapter-photo reveal"><img class="photo-shadow" src="img/foto-06.jpg" alt="Hot tea and gingerbread" loading="lazy"></div>
+        <div>
+          <p class="label reveal">Chapter 02 · Cafés</p>
+          <h2 class="title reveal">Then it finds the small tables.</h2>
+          <span class="script reveal">Comfort</span>
+          <p class="dropcap reveal">Two cups of tea, a gingerbread man in a paper bag, a friend across the table. Nobody checks the time.</p>
+          <p class="reveal">These are the scenes we will miss most one day, and we are living them right now.</p>
+        </div>
+      </article>
+
+      <article class="chapter" id="ch3">
+        <div class="chapter-photo reveal"><img class="photo-shadow" src="img/foto-02.jpg" alt="Golden reindeer at night" loading="lazy"></div>
+        <div>
+          <p class="label reveal">Chapter 03 · The city</p>
+          <h2 class="title reveal">The whole city glows.</h2>
+          <span class="script reveal">Magic</span>
+          <p class="dropcap reveal">Golden reindeer on the pavement, lights in every window, strangers stopping to take the same photo.</p>
+          <p class="reveal">Different streets, different songs, the same wish: to be with the ones you love when the clock turns.</p>
+        </div>
+      </article>
+
+      <article class="chapter" id="ch4">
+        <div class="chapter-photo reveal"><img class="photo-shadow" src="img/foto-09.jpg" alt="Two sleepy friends by the tree" loading="lazy"></div>
+        <div>
+          <p class="label reveal">Chapter 04 · Home</p>
+          <h2 class="title reveal">And it ends around us.</h2>
+          <span class="script reveal">Warmth</span>
+          <p class="dropcap reveal">When the countdown reaches zero, nobody remembers what was in the box. They remember who was in the room.</p>
+          <p class="reveal">So this year, before you count the seconds, count the people. Then go and tell them.</p>
+          <div class="hero-actions reveal"><a class="btn btn-solid" href="wishes.html">Write them a wish</a><a class="btn" href="gallery.html">See more moments</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Hope</span><span>Comfort</span><span>Magic</span><span>Warmth</span><span>Joy</span><span>Wonder</span>
+      <span>Hope</span><span>Comfort</span><span>Magic</span><span>Warmth</span><span>Joy</span><span>Wonder</span>
+    </div>
+  </div>
+
+  <section class="band">
+    <div class="container reveal">
+      <span class="big-number" data-count="d">17</span>
+      <p class="label" style="color:var(--muted)">Days left of <span data-this-year>2026</span></p>
+      <h2 style="margin-top:2rem">You can't wrap time. <em>You can only share it.</em></h2>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; <span data-year>2026</span> New Year Around Us · A web design class project</span>
+    <nav><a href="index.html#home">Home</a><a href="story.html">Story</a><a href="gallery.html">Gallery</a><a href="wishes.html">Wishes</a></nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,42 +1,67 @@
 # New Year Around Us
 
-Mesaj: "Ağacın altındaki en güzel hediye, etrafındaki insanlardır."
-Tasarım: tasarım kitindeki (tasarim-kiti) gece + altın görünümü.
+A multi-page New Year website made for our Web Design class. It brings together 30 photos we took ourselves in December in hotels, cafés, shops and on the streets.
 
-## Dosyalar
-- index.html: Ana sayfa (açılış animasyonu, hero fotoğrafı, geri sayım, ağaç ve hediyeler, kayan yazı, parallax bant, kartlar, mozaik)
-- story.html: Hikâye (4 bölümlük anlatı)
-- gallery.html: 30 fotoğraflık çerçeveli galeri (filtre, arama, büyük görüntüleyici)
-- wishes.html: Dilek duvarı
-- css/style.css: Tasarım kitinin stilleri ve siteye özel ekler (harici CSS)
-- js/main.js: Kaydırma efektleri, menü, animasyonlar, galeri, dilekler
-- js/photos.js: Fotoğraf listesi (başlık, kategori, duygu kelimesi)
-- img/foto-01.jpg … foto-30.jpg: sitenin 30 fotoğrafı (dikey 9:16, 900×1600)
-- img/hero.jpg: girişteki sağ fotoğraf · img/bant.jpg: parallax bandın fotoğrafı
+The main message of the site: "The best thing under the tree is whoever is sitting around it."
 
-## Fotoğrafları değiştirmek
-Yeni fotoğrafı aynı adla img/ klasörüne koyun. Başlık, kategori ve duygu kelimesini js/photos.js dosyasından değiştirin.
-Kategoriler: trees, lights, cozy, shops, decor.
-Bütün fotoğraflar dikey 9:16 (900×1600) olarak kırpıldı.
+The design uses the dark night colour and gold tones from our own design kit.
 
-## Hocanın kriterleri
-**Physical features (%30)**
-- Renk paleti: Night #0c0d12, Ivory #f6f1e8, Gold #d6b26e, Berry #a8323a, Pine #24483b. Zemin koyu, yazı krem, vurgu her yerde altın.
-- Fotoğraf kalitesi ve yönü: galerideki fotoğrafların hepsi dikey 9:16, beyaz paspartulu ahşap çerçevede.
-- Leading (satır aralığı): dev başlık 1.05, ara başlık 1.2, paragraf 1.8, altyazı 1.55.
-- 4 font ailesi: Cormorant Garamond (başlık), Jost Light (metin), Pinyon Script (el yazısı vurgu), DM Mono (menü, buton, etiket, sayı).
+## How to run
 
-**Functionality / Technical (%30)**
-- Navigasyon: sabit üst menü, kaydırınca buzlu cam olur, aktif sayfanın altı altın çizgili, mobilde Menu butonu.
-- Filtreleme: galeride 5 kategori çipi ve arama, sayaç ve ok tuşlarıyla gezilen büyük görüntüleyici.
-- Sayfalar düzgün: 4 sayfa, telefon ve bilgisayarda uyumlu.
-- CSS bağlantısı: <link rel="stylesheet" href="css/style.css">
+No setup is needed. Download the folder and open `index.html` in a browser. The site is built with plain HTML, CSS and JavaScript, without any libraries or frameworks.
 
-**HCI (%40)**
-- Loss aversion: "Some moments happen once a year. Some only happen once." bandı, kalan gün sayısı, "yılın %95'i geçti" çubuğu, canlı geri sayım.
-- Direct emotion: her fotoğrafın altında tek bir duygu kelimesi (Comfort, Joy, Wonder…), hediyelere tıklayınca çıkan mesajlar.
-- Stress out the main emotion: kayan duygu kelimeleri şeridi ve tam genişlik alıntı.
-- Narrative: hikâye sayfasındaki 4 bölüm (The road home, Cafés, The city, Home).
+## Pages
 
-## Hareketler
-Kaydırınca beliren öğeler (.reveal), kayan yazı şeridi, parallax bant, hero fotoğrafında yavaş yakınlaşma, menü çizgisi, buton ve çerçeve hover efektleri. Hepsi cubic-bezier(.2,.7,.2,1) eğrisini kullanır ve "hareketi azalt" ayarında kapanır.
+| Page | Content |
+| --- | --- |
+| `index.html` | Opening animation with Christmas music, main photo, countdown to the New Year, tree and presents, scrolling text strip, parallax band, cards and a photo mosaic |
+| `story.html` | A story in four chapters: The road home, Cafés, The city, Home |
+| `gallery.html` | A framed gallery of 30 photos with category filters, search and a large viewer |
+| `wishes.html` | A wish wall where visitors can leave a New Year wish |
+
+## Folder structure
+
+
+new-year-around-us/
+  index.html
+  story.html
+  gallery.html
+  wishes.html
+  css/style.css
+  js/main.js
+  js/photos.js
+  img/foto-01.jpg ... foto-30.jpg
+  img/hero.jpg
+  img/bant.jpg
+```
+
+- css/style.css: the design kit styles plus the site's own additions, in one external file.
+- js/main.js: scroll effects, menu, animations, gallery and wishes.
+- js/photos.js: the photo list. Each photo's title, category and emotion word are kept here.
+- img/foto-01.jpg to foto-30.jpg: the 30 photos on the site, all vertical 9:16 (900x1600).
+- img/hero.jpg: the large photo on the home page.
+- img/bant.jpg: the background photo of the parallax band.
+
+## Changing a photo
+
+1. Crop the new photo to vertical 9:16 (900x1600).
+2. Put it in the img/ folder with the same name as the old one.
+3. Update its title, category and emotion word in js/photos.js.
+
+Category codes: trees, lights, cozy, shops, decor.
+
+## Grading criteria
+
+### Physical features (30%)
+
+- *Colour palette:* Night #0c0d12, Ivory #f6f1e8, Gold #d6b26e, Berry #a8323a, Pine #24483b. Dark background, cream text, gold highlights.
+- *Photo quality and orientation:* All gallery photos are vertical 9:16, inside a wooden frame with a white mat.
+- *Leading:* Large titles 1.05, headings 1.2, paragraphs 1.8, photo captions 1.55.
+- *Fonts (4 families):* Cormorant Garamond (headings), Jost Light (body text), Pinyon Script (handwritten accents), DM Mono (menu, buttons, labels and numbers).
+
+### Functionality / Technical (30%)
+
+- *Navigation:* A fixed top menu that turns into frosted glass when the page is scrolled. The current page is marked with a gold line, and on phones the menu opens with a "Menu" button.
+- *Filtering:* 5 categories and a search box in the gallery. The large viewer shows the photo's position and can be browsed with the arrow keys.
+- *Pages:* Four pages that work on both phones and computers.
+- *CSS link:* All styles are in one external file, `css/style

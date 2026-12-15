@@ -65,3 +65,6 @@ Category codes: trees, lights, cozy, shops, decor.
 - *Filtering:* 5 categories and a search box in the gallery. The large viewer shows the photo's position and can be browsed with the arrow keys.
 - *Pages:* Four pages that work on both phones and computers.
 - *CSS link:* All styles are in one external file, `css/style
+
+BERENNAZ ÖZTÜRK
+HAZAL YENİCE
